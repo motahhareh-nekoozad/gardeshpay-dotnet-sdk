@@ -1,0 +1,15 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+.vscode/
+*.nupkg
+*.snupkg
+TestResults/
+coverage/
+.DS_Store
+.env
+.env.*
+*.DotSettings.user

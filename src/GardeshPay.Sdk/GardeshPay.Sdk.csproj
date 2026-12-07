@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;netstandard2.0</TargetFrameworks>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>GardeshPay.Sdk</RootNamespace>
+    <AssemblyName>GardeshPay.Sdk</AssemblyName>
+    <Version>0.1.0</Version>
+    <Authors>GardeshPay / PayGate365</Authors>
+    <Company>GardeshPay</Company>
+    <Description>Official .NET SDK for the GardeshPay Merchant API — create/verify payments, HMAC auth, webhook signature helpers.</Description>
+    <PackageId>GardeshPay.Sdk</PackageId>
+    <PackageTags>gardeshpay;paygate365;payment;iran;ipg;hmac;merchant-api;psp</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/motahhareh-nekoozad/gardeshpay-dotnet-sdk</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/motahhareh-nekoozad/gardeshpay-dotnet-sdk</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+    <PackageReference Include="System.Net.Http.Json" Version="8.0.1" />
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+</Project>
