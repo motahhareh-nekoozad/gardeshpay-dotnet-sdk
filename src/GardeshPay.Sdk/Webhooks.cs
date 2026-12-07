@@ -5,13 +5,13 @@ using System.Text;
 
 namespace GardeshPay.Sdk;
 
-/// <summary>Result of <see cref="Webhooks.Verify"/>.</summary>
+/// <summary>Result of webhook signature verification.</summary>
 public sealed class WebhookVerifyResult
 {
-    public bool Ok { get; init; }
-    public string? Reason { get; init; }
-    public string? Timestamp { get; init; }
-    public string? EventType { get; init; }
+    public bool Ok { get; set; }
+    public string? Reason { get; set; }
+    public string? Timestamp { get; set; }
+    public string? EventType { get; set; }
 }
 
 /// <summary>
